@@ -9,9 +9,9 @@ The project is organized into the following directories:
 ### Agents
 
 1. **Agent 1**: Jupyter Notebook implementation showcasing interactive workflows.
-2. **Agent 2**: Python script for task-specific automation.
-3. **Agent 3**: Python script for advanced NLP tasks (currently under debugging).
-4. **Agent 4**: Python script for data analysis and visualization.
+2. **Agent 2**: Python script for memory management for chat.
+3. **Agent 3**: Python script for tool usage.
+4. **Agent 4**: A complex graph built using lang graph to draft essays about a topic.
 
 ### RAG (Retrieval-Augmented Generation)
 
