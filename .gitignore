@@ -1,0 +1,24 @@
+# Ignore Python virtual environment folder
+langgraph-env/
+
+# Ignore .env files
+.env
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore SQLite database files
+*.sqlite3
+
+# Ignore compiled Python files
+__pycache__/
+*.py[cod]
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Ignore system files
+.DS_Store
+Thumbs.db
